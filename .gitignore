@@ -1,0 +1,8 @@
+.env
+venv/
+data/chroma_db/
+data/raw/
+data/chat_history.json
+__pycache__/
+*.pyc
+.cache/
